@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+    font-family: Arial,sans-serif;
+    background: linear-gradient(to right, #0e8de8, #4ce09b);
+    padding: 50px;
+}
+h1{
+    color: #4b0082;
+}
+p{
+    color: whitesmoke;
+    font-family: cursive;
+}
+#star-container{
+    margin-top: 20px;
+    font-size: 2rem;
+    word-wrap: break-word;
+    white-space: normal;
+}
+button{
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background: #6a5acd;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #483d8b;
+}
